@@ -1,4 +1,10 @@
 === README.md ===
+
+> 📢 **最新版本請前往正式站體驗：[https://acaciaeveryday.pages.dev](https://acaciaeveryday.pages.dev)**  
+> 本儲存庫保留早期 Vanilla JS 概念驗證原型；現行正式版已全面升級為 **React 19 + Vite + Google Drive 雲端同步架構**（請見 `AcaciaEveryDay` 專案）。
+
+---
+
 ✿ ACACIA Everyday
 
 「你有幾件重要的事，還有足夠的空檔好好呼吸。」
